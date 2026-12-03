@@ -37,6 +37,10 @@ print(f"Found {len(findings)} issues; SARIF version: {sarif_report['version']}")
 
 Bandit is a comprehensive tool, but `sast-rules-mini` is smaller, has zero runtime dependencies, provides ten precise rules, and outputs SARIF with correct non-ASCII code-point columns.
 
+## Agent skill
+
+`skill/sast-rules-mini/` is an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. Copy the folder into your agent's skills directory and ask for a security scan of Python code. It bundles the ten rules (PY001-PY010) with a standalone `scripts/sast_scan.py`, so it needs no installation and no network, and `references/` documents each rule with a safer alternative. It covers Python only and does no cross-function data flow.
+
 ## Security
 
 See [docs/SECURITY.md](docs/SECURITY.md) for the threat model and limitations.
